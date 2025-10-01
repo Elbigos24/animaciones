@@ -1,0 +1,12 @@
+body div#fondo{
+  background-image: url('/img/bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+#personaje{
+    position: absolute;
+    top:40px;
+    left: 120px;
+    width: 200px;
+}
